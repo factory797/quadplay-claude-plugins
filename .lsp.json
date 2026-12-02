@@ -1,0 +1,6 @@
+{
+  "pyxlscript": {
+    "command": "${user_config.quadplay_folder}/tools/lsp/lsp_server",
+    "extensionToLanguage": { ".pyxl": "pyxlscript" }
+  }
+}

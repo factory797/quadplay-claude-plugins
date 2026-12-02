@@ -1,0 +1,13 @@
+{
+  "name": "pyxlscript-lsp",
+  "displayName": "PyxlScript",
+  "description": "PyxlScript language server for quadplay games: completion, documentation, navigation, and compile errors",
+  "userConfig": {
+    "quadplay_folder": {
+      "type": "directory",
+      "title": "quadplay folder",
+      "description": "The folder where you installed quadplay",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "quadplay",
+  "description": "Claude Code plugins for quadplay",
+  "owner": {
+    "name": "Shmuel Ravensky"
+  },
+  "plugins": [
+    {
+      "name": "pyxlscript-lsp",
+      "source": "./",
+      "description": "PyxlScript language server for quadplay games"
+    }
+  ]
+}
